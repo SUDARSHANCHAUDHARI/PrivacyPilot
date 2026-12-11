@@ -63,6 +63,8 @@ After writing, run `grep -n '{{' privacy-policy/index.html`. No output (grep exi
 | `{{THIRD_PARTY_LIST}}` | See spec below |
 | `{{GDPR_SECTION}}` | See spec below |
 
+HTML-escape every value taken from the context or from a scanned file before inserting it: `&` → `&amp;`, `<` → `&lt;`, `>` → `&gt;`, `"` → `&quot;`, `'` → `&#39;`. Only the fixed markup in the specs below is raw HTML.
+
 **After substitution, verify no `{{` remains in the output. If any placeholder is unreplaced, the policy is incomplete — do not write the file.**
 
 ## Placeholder content specs

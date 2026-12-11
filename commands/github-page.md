@@ -9,6 +9,7 @@ Deploy the generated privacy policy to GitHub Pages.
 1. Ask for:
    - App name (e.g. YourApp)
    - Confirm the target repo name: `[appname-lowercase]-privacy-policy`
+   - `[appname-lowercase]` is the app name lowercased with every character outside `a-z0-9-` removed. Stop if it is empty. It is pasted into shell commands below, so never use the raw name.
 
 2. Check that `privacy-policy/index.html` exists in the current project. If not, stop and tell the user to run `/privacypilot:generate` first.
 

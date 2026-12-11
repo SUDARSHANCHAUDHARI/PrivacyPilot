@@ -16,6 +16,8 @@ Example:
 
 Example: `yourapp-privacy-policy`
 
+`[appname-lowercase]` is the app name lowercased with every character outside `a-z0-9-` removed. It goes into shell commands, so never use the raw name.
+
 ### One-time setup per app
 1. Create repo on GitHub: `${user_config.github_username}/[appname-lowercase]-privacy-policy`
 2. Push `index.html` to main branch

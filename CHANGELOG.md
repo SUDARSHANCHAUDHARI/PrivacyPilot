@@ -9,7 +9,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
-- Plugin icon (`.claude-plugin/icon.png`) for the Claude plugin directory
+- Plugin icon for the Claude plugin directory
 - `/privacypilot:data-safety` — drafts the Play Console Data Safety answers from the manifest and
   Gradle scan, marks every answer the files cannot prove as CONFIRM, and takes its inputs as
   arguments so it also runs non-interactively

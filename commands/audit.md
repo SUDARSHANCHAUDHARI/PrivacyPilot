@@ -45,6 +45,8 @@ Audit an Android app's manifest and existing privacy policy for compliance gaps.
    ✓ [items that are correctly disclosed]
 
    VERDICT: [Compliant / Needs Update / Significant Gaps]
+
+   Not legal advice. Ask a qualified lawyer about your own situation.
    ```
 
 4. Offer to auto-fix by running `/privacypilot:generate`

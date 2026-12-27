@@ -7,6 +7,8 @@
 ![Platform](https://img.shields.io/badge/platform-Claude%20Code-blueviolet)
 ![Target](https://img.shields.io/badge/target-Android%20%2F%20Google%20Play-brightgreen)
 
+**Not legal advice.** PrivacyPilot gives general information and drafts for you to review. It is not a lawyer and does not replace professional advice. For your own situation, ask a qualified lawyer.
+
 ---
 
 ## What It Does

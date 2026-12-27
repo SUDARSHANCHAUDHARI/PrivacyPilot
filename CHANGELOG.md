@@ -23,7 +23,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `/privacypilot:github-page` no longer runs `git push`. It gives you the upload page, you publish
   with your own GitHub login, and it checks the live page (#30)
 - The policy template is now a Markdown file with the same HTML in a fenced block, and `AGENTS.md`
-  is removed, so the plugin only ships file types the Claude plugin directory accepts
+  is removed, so the plugin only ships files the Claude plugin directory accepts (#33)
+- The full documentation moved to `docs/documentation.md` (#33)
 
 ### Fixed
 - Installed copies now get updates: `version` is no longer pinned in the manifests, so Claude Code

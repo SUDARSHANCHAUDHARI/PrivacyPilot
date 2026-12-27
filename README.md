@@ -138,6 +138,8 @@ PrivacyPilot/
 │                                #   gdpr-compliance, play-data-safety, github-pages-deploy
 ├── templates/
 │   └── privacy-policy-template.md
+├── docs/
+│   └── documentation.md
 ├── README.md
 ├── CHANGELOG.md
 └── LICENSE
@@ -164,7 +166,7 @@ SudarshanTechLabs
 
 ## Documentation
 
-For full details — all detected permissions, all SDKs, compliance coverage, GitHub Pages setup guide, and plugin architecture — see [DOCUMENTATION.md](DOCUMENTATION.md).
+For full details — all detected permissions, all SDKs, compliance coverage, GitHub Pages setup guide, and plugin architecture — see [docs/documentation.md](docs/documentation.md).
 
 ---
 

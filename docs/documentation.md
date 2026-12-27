@@ -1,6 +1,6 @@
 # PrivacyPilot — Full Documentation
 
-This document covers everything needed to use PrivacyPilot effectively. See [README.md](README.md) for a quick overview.
+This document covers everything needed to use PrivacyPilot effectively. See [README.md](../README.md) for a quick overview.
 
 ---
 
@@ -490,8 +490,9 @@ PrivacyPilot/
 │   └── github-pages-deploy/     # GitHub Pages publishing steps
 ├── templates/
 │   └── privacy-policy-template.md    # Base HTML structure for generated policy
+├── docs/
+│   └── documentation.md         # This file — full reference
 ├── README.md                    # Quick overview
-├── DOCUMENTATION.md             # This file — full reference
 ├── CHANGELOG.md                 # Version history
 └── LICENSE                      # MIT
 ```

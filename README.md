@@ -1,6 +1,6 @@
 # PrivacyPilot — Claude Code Plugin
 
-> Scan your `AndroidManifest.xml` and Gradle files, generate a Play Store-compliant privacy policy, and deploy it to GitHub Pages — all from Claude Code.
+> Scan your `AndroidManifest.xml` and Gradle files, generate a Play Store-compliant privacy policy, and publish it on GitHub Pages with guided steps.
 
 [![Release](https://img.shields.io/github/v/release/SUDARSHANCHAUDHARI/PrivacyPilot?color=blue)](https://github.com/SUDARSHANCHAUDHARI/PrivacyPilot/releases/latest)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -15,13 +15,13 @@
 2. Reads `build.gradle` / `libs.versions.toml` — detects every third-party SDK
 3. Maps permissions and SDKs to the exact data they collect
 4. Generates a complete, mobile-friendly HTML privacy policy
-5. Deploys it to GitHub Pages and gives you the URL for Play Console
+5. Guides you through publishing it on GitHub Pages, checks the live page and gives you the URL for Play Console
 
 ## Why This Exists
 
 Manually maintaining privacy policies across 22+ apps was producing drift. Policies went out of sync when new permissions were added. URLs were sometimes missing from Play Console submissions. Each new app required remembering to create a policy, host it, and submit the URL.
 
-PrivacyPilot automates the entire policy lifecycle: it reads what your app actually collects (from the manifest and Gradle files), generates a compliant HTML policy, and deploys it to a predictable GitHub Pages URL. Every app gets a policy URL on first release. Policy updates are one command when permissions change.
+PrivacyPilot automates the entire policy lifecycle: it reads what your app actually collects (from the manifest and Gradle files), generates a compliant HTML policy, and helps you publish it at a predictable GitHub Pages URL. Every app gets a policy URL on first release. Policy updates are one command when permissions change.
 
 
 ---
@@ -55,7 +55,7 @@ When you enable the plugin, Claude Code prompts you for your developer details o
 |---|---|
 | `/privacypilot:generate` | Scan manifest + Gradle, generate complete privacy policy HTML |
 | `/privacypilot:audit` | Audit an existing policy for compliance gaps |
-| `/privacypilot:github-page` | Deploy the generated policy to GitHub Pages |
+| `/privacypilot:github-page` | Publish the generated policy on GitHub Pages |
 | `/privacypilot:update` | Update an existing policy when permissions or SDKs change |
 | `/privacypilot:data-safety` | Draft the Play Console Data Safety form answers from the same scan |
 
@@ -69,11 +69,11 @@ When you enable the plugin, Claude Code prompts you for your developer details o
 ```
 Provide your `AndroidManifest.xml` path, `build.gradle` path, app name, and package name. Output is saved to `privacy-policy/index.html`.
 
-**2. Deploy to GitHub Pages**
+**2. Publish on GitHub Pages**
 ```
 /privacypilot:github-page
 ```
-Reviews the deployment plan, asks for confirmation, then pushes to GitHub Pages.
+Shows where the policy goes and the upload steps. You upload the file with your own GitHub login, then it checks the live page.
 
 **3. Add the URL to Play Console**
 

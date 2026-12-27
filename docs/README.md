@@ -1,6 +1,6 @@
 # PrivacyPilot — Full Documentation
 
-This document covers everything needed to use PrivacyPilot effectively. See [README.md](../../../README.md) for a quick overview.
+This document covers everything needed to use PrivacyPilot effectively. See [README.md](../README.md) for a quick overview.
 
 ---
 
@@ -484,13 +484,14 @@ PrivacyPilot/
 │   └── policy-writer.md         # Generates HTML privacy policy
 ├── skills/
 │   ├── permission-data-map/     # Android permission → data type mapping table
-│   │   └── references/documentation.md  # This file — full reference
 │   ├── sdk-disclosure-rules/    # SDK disclosure requirement rules
 │   ├── gdpr-compliance/         # GDPR section generation rules
 │   ├── play-data-safety/        # Play Data Safety form alignment
 │   └── github-pages-deploy/     # GitHub Pages publishing steps
 ├── templates/
 │   └── privacy-policy-template.md    # Base HTML structure for generated policy
+├── docs/
+│   └── README.md                # This file — full reference
 ├── README.md                    # Quick overview
 ├── CHANGELOG.md                 # Version history
 └── LICENSE                      # MIT

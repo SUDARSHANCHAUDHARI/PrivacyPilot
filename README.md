@@ -28,6 +28,13 @@ PrivacyPilot automates the entire policy lifecycle: it reads what your app actua
 
 ## Install
 
+With Claude Code 2.1.275 or later, one line is enough:
+```bash
+/plugin install privacypilot --marketplace SUDARSHANCHAUDHARI/PrivacyPilot
+```
+
+On an older version, use two steps.
+
 **Step 1 — Add the marketplace**
 ```bash
 /plugin marketplace add SUDARSHANCHAUDHARI/PrivacyPilot

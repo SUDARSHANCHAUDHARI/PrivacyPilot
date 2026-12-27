@@ -28,8 +28,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   is removed, so the plugin only ships files the Claude plugin directory accepts (#33)
 
 ### Fixed
-- Installed copies now get updates: `version` is no longer pinned in the manifests, so Claude Code
-  treats every commit on `main` as a new version (#26)
+- `plugin.json` has a `version` again, and it matches the GitHub release. Installed copies update when
+  that number goes up, so every release must raise it (#37)
 
 ## [1.0.0] — 2026-04-05
 

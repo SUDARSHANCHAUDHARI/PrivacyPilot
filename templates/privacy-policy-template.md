@@ -1,3 +1,6 @@
+Base HTML for the generated privacy policy: use only what is inside the fenced block, and replace every `{{PLACEHOLDER}}` token.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -72,3 +75,4 @@
 
 </body>
 </html>
+```

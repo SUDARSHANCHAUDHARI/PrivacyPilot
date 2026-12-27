@@ -137,7 +137,7 @@ PrivacyPilot/
 ├── skills/                      # permission-data-map, sdk-disclosure-rules,
 │                                #   gdpr-compliance, play-data-safety, github-pages-deploy
 ├── templates/
-│   └── privacy-policy-template.html
+│   └── privacy-policy-template.md
 ├── README.md
 ├── CHANGELOG.md
 └── LICENSE

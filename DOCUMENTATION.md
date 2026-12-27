@@ -489,7 +489,7 @@ PrivacyPilot/
 │   ├── play-data-safety/        # Play Data Safety form alignment
 │   └── github-pages-deploy/     # GitHub Pages publishing steps
 ├── templates/
-│   └── privacy-policy-template.html  # Base HTML structure for generated policy
+│   └── privacy-policy-template.md    # Base HTML structure for generated policy
 ├── README.md                    # Quick overview
 ├── DOCUMENTATION.md             # This file — full reference
 ├── CHANGELOG.md                 # Version history

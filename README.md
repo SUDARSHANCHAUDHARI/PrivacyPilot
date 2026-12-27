@@ -2,7 +2,7 @@
 
 > Scan your `AndroidManifest.xml` and Gradle files, generate a Play Store-compliant privacy policy, and deploy it to GitHub Pages — all from Claude Code.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+[![Release](https://img.shields.io/github/v/release/SUDARSHANCHAUDHARI/PrivacyPilot?color=blue)](https://github.com/SUDARSHANCHAUDHARI/PrivacyPilot/releases/latest)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-Claude%20Code-blueviolet)
 ![Target](https://img.shields.io/badge/target-Android%20%2F%20Google%20Play-brightgreen)

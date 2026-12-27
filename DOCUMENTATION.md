@@ -1,6 +1,6 @@
 # PrivacyPilot — Full Documentation
 
-This document covers everything needed to use PrivacyPilot effectively. See [README.md](../README.md) for a quick overview.
+This document covers everything needed to use PrivacyPilot effectively. See [README.md](README.md) for a quick overview.
 
 ---
 
@@ -350,7 +350,7 @@ build.gradle ────────► sdk-detector ───────┘
 
 ## Configuration Reference
 
-Configuration is stored globally via Claude Code's plugin `userConfig` system. Values are substituted automatically into every command and agent prompt using `${user_config.KEY}` tokens.
+Configuration is stored globally via Claude Code's plugin `userConfig` system. Values are substituted automatically into every command and agent prompt through `user_config` tokens, one per key below.
 
 | Key | Title | Description | Used in |
 |---|---|---|---|
@@ -490,9 +490,8 @@ PrivacyPilot/
 │   └── github-pages-deploy/     # GitHub Pages publishing steps
 ├── templates/
 │   └── privacy-policy-template.md    # Base HTML structure for generated policy
-├── docs/
-│   └── README.md                # This file — full reference
 ├── README.md                    # Quick overview
+├── DOCUMENTATION.md             # This file — full reference
 ├── CHANGELOG.md                 # Version history
 └── LICENSE                      # MIT
 ```

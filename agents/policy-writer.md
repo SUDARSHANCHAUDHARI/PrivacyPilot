@@ -42,7 +42,7 @@ A complete HTML privacy policy covering:
 10. **Contact us** — developer contact info
 
 ## Output file
-Read `${CLAUDE_PLUGIN_ROOT}/templates/privacy-policy-template.html` using the Read tool. Use it as your base. Replace every `{{PLACEHOLDER}}` token before writing.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/privacy-policy-template.md` using the Read tool. Use only the content of its ```` ```html ```` fenced block as your base. Replace every `{{PLACEHOLDER}}` token before writing. Write plain HTML, without the intro line or the fence lines.
 
 Use the Write tool to save to `output_path` from the context object above. Never save to any other location or repo.
 

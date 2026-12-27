@@ -49,5 +49,7 @@ Generate a complete privacy policy for an Android app by scanning its manifest a
    File saved: privacy-policy/index.html
    Privacy policy URL: https://${user_config.github_username}.github.io/[appname-lowercase]-privacy-policy/
 
+   Not legal advice. Review the policy, and ask a qualified lawyer about your own situation.
+
    Next: Run /privacypilot:github-page to publish it on GitHub Pages
    ```

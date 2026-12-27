@@ -18,6 +18,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   advertising ID, data deletion, contact, effective date, markup in names, unsupported claims
 
 ### Changed
+- README, plugin description, GDPR and Data Safety skills, and the audit and generate reports now say
+  that PrivacyPilot is not legal advice (#35)
 - `/privacypilot:generate` runs `policy-verifier` after writing the policy and holds back the deploy
   suggestion until every check passes (fixes raw placeholder tokens reaching the live page)
 - `/privacypilot:github-page` no longer runs `git push`. It gives you the upload page, you publish

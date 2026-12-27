@@ -5,6 +5,9 @@ description: GDPR and international privacy law requirements for Android apps. U
 
 ## GDPR Compliance for Android Apps
 
+**Not legal advice.** This is general information, not professional advice. Say so in every answer or
+report based on it, and tell the user to ask a qualified lawyer about their own situation.
+
 ### Who GDPR applies to
 GDPR applies if your app is distributed to users in the European Union, regardless of where you (the developer) are based. Even if you are based outside the EU, GDPR applies to your EU users.
 

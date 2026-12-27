@@ -5,6 +5,9 @@ description: How to complete the Play Console Data Safety form accurately. Use w
 
 ## Play Console Data Safety Form
 
+**Not legal advice.** This is general information, not professional advice. Say so in every answer or
+report based on it, and tell the user to ask a qualified lawyer about their own situation.
+
 ### Navigation
 Play Console → App → Policy → Data Safety
 

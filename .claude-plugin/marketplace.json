@@ -1,7 +1,7 @@
 {
   "name": "privacypilot",
   "metadata": {
-    "description": "Generate Play Store-compliant Android privacy policies from manifest and Gradle files. Guides publishing on GitHub Pages."
+    "description": "Generate Play Store-compliant Android privacy policies from manifest and Gradle files. Guides publishing on GitHub Pages. Not legal advice."
   },
   "owner": {
     "name": "SUDARSHANCHAUDHARI"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "privacypilot",
-      "description": "Automatically generate Play Store-compliant privacy policies from AndroidManifest.xml and Gradle dependencies. Guides publishing on GitHub Pages.",
+      "description": "Automatically generate Play Store-compliant privacy policies from AndroidManifest.xml and Gradle dependencies. Guides publishing on GitHub Pages. Not legal advice.",
       "source": "./",
       "category": "android",
       "author": {

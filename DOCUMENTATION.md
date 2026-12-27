@@ -76,7 +76,7 @@ Third-party sharing: Google (AdMob, Firebase)
 File saved: privacy-policy/index.html
 Privacy policy URL: https://yourhandle.github.io/myapp-privacy-policy/
 
-Next: Run /privacypilot:github-page to deploy to GitHub Pages
+Next: Run /privacypilot:github-page to publish it on GitHub Pages
 ```
 
 ---
@@ -123,20 +123,18 @@ If gaps are found, the command offers to run `/privacypilot:generate` to auto-fi
 
 ### /privacypilot:github-page
 
-Deploys your `privacy-policy/index.html` to a dedicated GitHub Pages repository, making the policy publicly accessible at a stable URL.
+Helps you publish `privacy-policy/index.html` in its own GitHub Pages repository, at a stable public URL. You upload the file with your own GitHub login; Claude never uses it.
 
 **Prerequisites:**
 - `privacy-policy/index.html` must already exist (run `/privacypilot:generate` first)
 - A public GitHub repository named `[appname-lowercase]-privacy-policy` must exist
-  - Go to github.com/new → name it `myapp-privacy-policy` → set to Public → do NOT initialise with README
+  - Go to github.com/new → name it `myapp-privacy-policy` → set to Public → tick "Add a README file"
 
 **What it does:**
-1. Shows the deployment plan including the target repo, URL, and branch
-2. Asks for your explicit confirmation before running any git commands
-3. Initialises git in the `privacy-policy/` folder (if not already a repo)
-4. Sets the remote to your GitHub repository
-5. Commits and pushes `index.html` to the `main` branch
-6. Reminds you to enable GitHub Pages in repo Settings if this is the first deployment
+1. Shows the publishing plan including the target repo, URL, and branch
+2. Gives you the upload page for the repo and the file to drag in
+3. Reminds you to enable GitHub Pages in repo Settings the first time
+4. Checks that the live page shows the new policy
 
 **Resulting URL format:**
 ```
@@ -145,7 +143,7 @@ https://[github-username].github.io/[appname-lowercase]-privacy-policy/
 
 This URL goes directly into Play Console → Store Presence → Store Settings → Privacy policy URL.
 
-**First deployment only:** After pushing, go to the repo on GitHub → Settings → Pages → Source: Deploy from branch → Branch: main → Folder: / (root) → Save. The page goes live within 1–2 minutes.
+**First time only:** After the upload, go to the repo on GitHub → Settings → Pages → Source: Deploy from branch → Branch: main → Folder: / (root) → Save. The page goes live within 1–2 minutes.
 
 ---
 
@@ -163,7 +161,7 @@ Updates an existing privacy policy when your app's permissions or third-party SD
 3. Compares the current state against what the policy already discloses
 4. Produces a diff showing exactly what sections need to be added, updated, or removed
 5. Generates the updated policy and asks for confirmation before overwriting the file
-6. After update, prompts you to run `/privacypilot:github-page` to redeploy
+6. After update, prompts you to run `/privacypilot:github-page` to publish the new version
 
 **Example diff output:**
 ```
@@ -416,16 +414,16 @@ This creates `privacy-policy/index.html` in your project directory.
 2. Name the repo: `[appname-lowercase]-privacy-policy`
    - Example: for an app called "My App" → `myapp-privacy-policy`
 3. Set visibility to **Public** (required for GitHub Pages)
-4. Do **not** initialise with a README or any files
+4. Tick **Add a README file**, so the `main` branch exists
 5. Click **Create repository**
 
-### Step 3 — Deploy
+### Step 3 — Publish
 
 ```
 /privacypilot:github-page
 ```
 
-Provide the app name when asked. The command will show a deployment plan and ask for your confirmation before running any git operations.
+Provide the app name when asked. The command shows the publishing plan and the upload page. Drag in `privacy-policy/index.html` and click **Commit changes**.
 
 ### Step 4 — Enable GitHub Pages (first time only)
 
@@ -440,7 +438,7 @@ The page goes live at:
 https://[github-username].github.io/[appname-lowercase]-privacy-policy/
 ```
 
-Takes 1–2 minutes after the first push.
+Takes 1–2 minutes after the first upload.
 
 ### Step 5 — Add to Play Console
 
@@ -464,7 +462,7 @@ After the policy is regenerated, run:
 /privacypilot:github-page
 ```
 
-The updated policy is pushed to the same repository and the URL stays the same — no need to update Play Console.
+Upload the new file to the same repository; the URL stays the same — no need to update Play Console.
 
 ---
 
@@ -489,7 +487,7 @@ PrivacyPilot/
 │   ├── sdk-disclosure-rules/    # SDK disclosure requirement rules
 │   ├── gdpr-compliance/         # GDPR section generation rules
 │   ├── play-data-safety/        # Play Data Safety form alignment
-│   └── github-pages-deploy/     # GitHub Pages deployment logic
+│   └── github-pages-deploy/     # GitHub Pages publishing steps
 ├── templates/
 │   └── privacy-policy-template.html  # Base HTML structure for generated policy
 ├── README.md                    # Quick overview

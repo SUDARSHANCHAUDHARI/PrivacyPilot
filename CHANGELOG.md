@@ -20,6 +20,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 - `/privacypilot:generate` runs `policy-verifier` after writing the policy and holds back the deploy
   suggestion until every check passes (fixes raw placeholder tokens reaching the live page)
+- `/privacypilot:github-page` no longer runs `git push`. It gives you the upload page, you publish
+  with your own GitHub login, and it checks the live page (#30)
 
 ### Fixed
 - Installed copies now get updates: `version` is no longer pinned in the manifests, so Claude Code

@@ -34,7 +34,7 @@ Generate a complete privacy policy for an Android app by scanning its manifest a
    - Save path: `privacy-policy/index.html` in the current project directory
 
 5. Spawn policy-verifier agent on `privacy-policy/index.html`, passing the same manifest-reader and
-   sdk-detector output. If any check fails, show its report and do not suggest deploying until the
+   sdk-detector output. If any check fails, show its report and do not suggest publishing until the
    failures are fixed.
 
 6. Output summary:
@@ -49,5 +49,5 @@ Generate a complete privacy policy for an Android app by scanning its manifest a
    File saved: privacy-policy/index.html
    Privacy policy URL: https://${user_config.github_username}.github.io/[appname-lowercase]-privacy-policy/
 
-   Next: Run /privacypilot:github-page to deploy to GitHub Pages
+   Next: Run /privacypilot:github-page to publish it on GitHub Pages
    ```

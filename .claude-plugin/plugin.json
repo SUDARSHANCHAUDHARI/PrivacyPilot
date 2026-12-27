@@ -1,6 +1,6 @@
 {
   "name": "privacypilot",
-  "description": "Automatically generate Play Store-compliant privacy policies from AndroidManifest.xml and Gradle dependencies. Deploys to GitHub Pages.",
+  "description": "Automatically generate Play Store-compliant privacy policies from AndroidManifest.xml and Gradle dependencies. Guides publishing on GitHub Pages.",
   "author": {
     "name": "SUDARSHANCHAUDHARI",
     "url": "https://github.com/SUDARSHANCHAUDHARI"
@@ -31,7 +31,7 @@
     "github_username": {
       "title": "GitHub Username",
       "type": "string",
-      "description": "GitHub username for GitHub Pages deployment (e.g. your-username)",
+      "description": "GitHub username for the GitHub Pages address (e.g. your-username)",
       "sensitive": false
     },
     "country": {

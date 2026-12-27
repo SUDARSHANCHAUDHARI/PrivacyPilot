@@ -37,4 +37,4 @@ Update an existing privacy policy when app permissions or SDKs change.
 
 6. Generate the updated policy and ask for confirmation before overwriting
 
-7. After update, run github-page command to redeploy
+7. After the update, suggest `/privacypilot:github-page` to publish the new version

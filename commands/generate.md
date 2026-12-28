@@ -11,7 +11,8 @@ Generate a complete privacy policy for an Android app by scanning its manifest a
    - Path to `app/build.gradle.kts` or `build.gradle`
    - App name (display name)
    - Package name (e.g. com.example.yourapp)
-   - Developer/company name (default: ${user_config.company})
+   - Developer name (default: ${user_config.developer_name})
+   - Company (default: ${user_config.company})
    - Contact email (default: ${user_config.email})
    - Developer country (default: ${user_config.country})
 
@@ -28,7 +29,7 @@ Generate a complete privacy policy for an Android app by scanning its manifest a
 
 4. Spawn policy-writer agent, passing:
    - App name, package name
-   - Developer/company name, contact email, country collected in step 1
+   - Developer name, company, contact email, country collected in step 1
    - Full permissions output from manifest-reader
    - Full SDK output from sdk-detector
    - Save path: `privacy-policy/index.html` in the current project directory

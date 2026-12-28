@@ -41,10 +41,10 @@ Base HTML for the generated privacy policy: use only what is inside the fenced b
 {{THIRD_PARTY_LIST}}
 
 <h2>Data Retention</h2>
-<p>We retain collected information for as long as necessary to provide our services. Crash reports and analytics data are retained for up to 90 days. If you wish to request deletion of your data, please contact us at {{CONTACT_EMAIL}}.</p>
+<p>We retain collected information for as long as necessary to provide our services. Third-party services keep the data they collect according to their own privacy policies. If you wish to request deletion of your data, please contact us at {{CONTACT_EMAIL}}.</p>
 
 <h2>Data Security</h2>
-<p>We value your trust and use commercially acceptable means to protect your information. All data transmitted between the App and our servers is encrypted using HTTPS. However, no method of transmission over the internet or electronic storage is 100% secure.</p>
+<p>We value your trust and use commercially acceptable means to protect your information. However, no method of transmission over the internet or electronic storage is 100% secure.</p>
 
 <h2>Children's Privacy</h2>
 <p>Our App is not directed to children under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at {{CONTACT_EMAIL}}.</p>
@@ -70,6 +70,7 @@ Base HTML for the generated privacy policy: use only what is inside the fenced b
 <ul>
   <li>Email: {{CONTACT_EMAIL}}</li>
   <li>Developer: {{DEVELOPER_NAME}}</li>
+  <li>Company: {{COMPANY}}</li>
   <li>Country: {{COUNTRY}}</li>
 </ul>
 

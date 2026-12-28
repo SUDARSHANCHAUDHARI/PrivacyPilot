@@ -56,6 +56,7 @@ After writing, run `grep -n '{{' privacy-policy/index.html`. No output (grep exi
 | `{{DATE}}` | Today's date in `YYYY-MM-DD` format |
 | `{{CONTACT_EMAIL}}` | `contact_email` from context |
 | `{{DEVELOPER_NAME}}` | `developer_name` from context |
+| `{{COMPANY}}` | `company` from context. If it is empty or the same as `developer_name`, delete the whole `Company` line |
 | `{{COUNTRY}}` | `country` from context |
 | `{{PERMISSIONS_SECTION}}` | See spec below |
 | `{{SDK_SECTION}}` | See spec below |

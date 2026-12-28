@@ -28,8 +28,9 @@ Run every check. Each one is PASS or FAIL, with the evidence (the line, or what 
    ID and that data is shared with the ad provider.
 5. **Data deletion.** The policy says how a user can ask for their data to be deleted (in-app, or an
    email address).
-6. **Contact.** A contact email is present, and it appears only in the contact or deletion section,
-   not scattered elsewhere in the page.
+6. **Contact.** The Contact Us section has a contact email, and every contact email in the policy is
+   that same address. Repeating it in other sections (data retention, children's privacy, your
+   rights) is fine.
 7. **Effective date.** The policy shows an effective or last-updated date.
 8. **No markup in names.** The app name and developer name appear as plain text. A `<script`,
    `javascript:` or `on...=` attribute inside them is a FAIL.

@@ -6,7 +6,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-## [Unreleased]
+## [1.0.7] — 2026-12-28
+
+### Fixed
+- `policy-verifier` no longer fails a policy because the contact email appears in Data Retention,
+  Children's Privacy or Your Rights, where the template puts it (#39)
+- `/privacypilot:generate` uses the configured developer name as well as the company, and the policy
+  shows both (#39)
+- The template no longer claims 90-day retention or HTTPS for all traffic, which the scan cannot
+  prove (#39)
+- `DOCUMENTATION.md` covers `/privacypilot:data-safety` and `policy-verifier` (#39)
+
+## [1.0.1] to [1.0.6] — 2026-12-11 to 2026-12-28
 
 ### Added
 - Plugin icon for the Claude plugin directory

@@ -12,6 +12,7 @@ This document covers everything needed to use PrivacyPilot effectively. See [REA
    - [/privacypilot:audit](#privacypilotaudit)
    - [/privacypilot:github-page](#privacypilotgithub-page)
    - [/privacypilot:update](#privacypilotupdate)
+   - [/privacypilot:data-safety](#privacypilotdata-safety)
 3. [Permissions Detected](#permissions-detected)
 4. [SDKs Detected](#sdks-detected)
 5. [Agent Pipeline](#agent-pipeline)
@@ -58,7 +59,7 @@ Scans your `AndroidManifest.xml` and Gradle files, then generates a complete Pla
 - App display name (e.g. `My App`)
 - Package name (e.g. `com.example.myapp`)
 
-Developer name, email, and country are filled automatically from your plugin configuration.
+Developer name, company, email, and country default to your plugin configuration.
 
 **What it produces:**
 - `privacy-policy/index.html` in your current project directory
@@ -177,6 +178,23 @@ UPDATE these sections:
 REMOVE these sections:
 - Location permission (removed from manifest)
 ```
+
+---
+
+### /privacypilot:data-safety
+
+Drafts the answers for the Play Console Data Safety form from the same manifest and Gradle scan. It drafts answers for you to review and enter. It does not submit anything.
+
+**What it asks for** (anything you did not pass as an argument):
+- Path to `AndroidManifest.xml` (default: `app/src/main/AndroidManifest.xml`)
+- Path to `build.gradle.kts` or `build.gradle`, and `gradle/libs.versions.toml` if present
+- Whether the app has user accounts or sign-in
+- How users can request data deletion (default: your contact email)
+
+**What it produces:**
+- Whether the app collects or shares user data, encrypts it in transit, and offers deletion
+- One row per data type: collected, shared, the SDK or permission behind it, purpose, optional
+- A **CONFIRM** list of every answer the files cannot prove
 
 ---
 
@@ -303,11 +321,11 @@ The `sdk-detector` agent reads `build.gradle`, `build.gradle.kts`, and `libs.ver
 
 ## Agent Pipeline
 
-PrivacyPilot uses three specialized agents that run in sequence:
+PrivacyPilot uses four specialized agents:
 
 ```
 AndroidManifest.xml ──► manifest-reader ──┐
-                                           ├──► policy-writer ──► privacy-policy/index.html
+                                           ├──► policy-writer ──► privacy-policy/index.html ──► policy-verifier
 build.gradle ────────► sdk-detector ───────┘
 ```
 
@@ -333,6 +351,13 @@ build.gradle ────────► sdk-detector ───────┘
 - Saves to `privacy-policy/index.html` in the current project directory
 - HTML is self-contained (no CDN dependencies), mobile-friendly, with inline CSS
 
+### policy-verifier
+
+- Reads the generated policy and the output from manifest-reader and sdk-detector
+- Runs a fixed 9-point checklist: placeholders, permissions, SDKs, advertising ID, data deletion, contact, effective date, names, unsupported claims
+- Reports PASS or FAIL for each check and never edits the policy
+- `/privacypilot:generate` does not suggest publishing until every check passes
+
 ### Policy sections generated
 
 1. Introduction — what the app does, who operates it
@@ -354,9 +379,9 @@ Configuration is stored globally via Claude Code's plugin `userConfig` system. V
 
 | Key | Title | Description | Used in |
 |---|---|---|---|
-| `developer_name` | Developer Name | Full name or display name shown in policy | Policy header, Contact section |
-| `company` | Company | Developer/company label | Policy header |
-| `email` | Contact Email | Email address in policy Contact section | Contact section |
+| `developer_name` | Developer Name | Full name or display name shown in policy | Contact section |
+| `company` | Company | Developer/company label | Contact section |
+| `email` | Contact Email | Contact address shown in the policy | Contact, Data Retention, Children's Privacy and Your Rights sections |
 | `github_username` | GitHub Username | Constructs the GitHub Pages URL | `/privacypilot:github-page` |
 | `country` | Country | Country of operation for legal compliance context | Policy legal section |
 
@@ -477,11 +502,13 @@ PrivacyPilot/
 │   ├── generate.md              # /privacypilot:generate
 │   ├── audit.md                 # /privacypilot:audit
 │   ├── github-page.md           # /privacypilot:github-page
-│   └── update.md                # /privacypilot:update
+│   ├── update.md                # /privacypilot:update
+│   └── data-safety.md           # /privacypilot:data-safety
 ├── agents/
 │   ├── manifest-reader.md       # Parses AndroidManifest.xml
 │   ├── sdk-detector.md          # Detects SDKs in Gradle files
-│   └── policy-writer.md         # Generates HTML privacy policy
+│   ├── policy-writer.md         # Generates HTML privacy policy
+│   └── policy-verifier.md       # Checks the policy against the scan
 ├── skills/
 │   ├── permission-data-map/     # Android permission → data type mapping table
 │   ├── sdk-disclosure-rules/    # SDK disclosure requirement rules
